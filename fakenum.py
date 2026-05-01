@@ -1,7 +1,7 @@
 import requests
 import time
 
-API_KEY = "SENIN_API_ANAHTARIN"
+API_KEY = "AC5594be456c7f12980011aa4bfc737907"
 SERVICE = "whatsapp" # Hangi platform için doğrulama yapacaksan
 COUNTRY = "tr"
 
@@ -10,7 +10,7 @@ def numara_al():
     print("Numara kiralanıyor...")
     # response = requests.get(f"https://api.servis.com/getNumber?api_key={API_KEY}&service={SERVICE}")
     # return response.json()
-    return {"id": "12345", "number": "+90555..."}
+    return {"id": "12345", "number": "+905071839334"}
 
 def sms_bekle(activation_id):
     print("SMS bekleniyor (60 saniye)...")
